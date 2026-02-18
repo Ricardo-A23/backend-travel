@@ -21,6 +21,7 @@ public class HotelId {
         public static HotelId generate() {
             return new HotelId(UUID.randomUUID());
         }
+
         public UUID getId() {
             return id;
         }

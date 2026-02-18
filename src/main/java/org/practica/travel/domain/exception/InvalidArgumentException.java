@@ -1,7 +1,7 @@
 package org.practica.travel.domain.exception;
 
 public class InvalidArgumentException extends RuntimeException {
-    public InvalidArgumentException(String message) {
-        super(message);
+    public InvalidArgumentException(Object value) {
+        super("Invalid argument: " + value.toString());
     }
 }
